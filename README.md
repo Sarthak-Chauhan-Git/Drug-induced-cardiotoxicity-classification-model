@@ -1,4 +1,4 @@
-# 🫀 Drug-Induced Cardiotoxicity Classification Model
+# Drug-induced cardiotoxicity classification
 
 A machine learning project for predicting whether a drug compound is likely to cause cardiotoxicity — a critical safety concern in pharmaceutical development.
 
@@ -73,7 +73,7 @@ jupyter notebook Cardiotoxicity.ipynb
 
 ## 📊 Results
 
-The model classifies drug compounds as **cardiotoxic** or **non-cardiotoxic** based on their chemical properties. Performance is evaluated on held-out test data using standard classification metrics.
+The model classifies drug compounds as **cardiotoxic** or **non-cardiotoxic** based on their chemical properties. The notebook contains the experiments. This README does not yet reproduce or verify numerical results. An independent evaluation should document dataset provenance, the split policy, class support and suitable metrics; consider a scaffold-based split when molecular structures allow it.
 
 ---
 
