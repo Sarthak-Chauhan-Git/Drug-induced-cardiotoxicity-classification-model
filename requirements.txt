@@ -1,0 +1,12 @@
+# Direct notebook imports (historical transitive versions not verified).
+jupyter
+kagglehub
+numpy
+pandas
+matplotlib
+seaborn
+torch
+scikit-learn
+xgboost
+shap
+scipy
